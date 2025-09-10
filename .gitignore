@@ -1,0 +1,10 @@
+Celeb-DF/
+Celeb-DF-v2/
+Extra (gitignore)/
+ML papers/
+.idea/
+OpenFace_2.2.0_win_x64/
+
+ViT_mehvish.py
+mehvish_rnn.py
+*.pdf

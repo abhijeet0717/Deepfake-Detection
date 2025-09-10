@@ -1,0 +1,10 @@
+Input:C:\Users\91707\Desktop\Deepfake ML project\Celeb-DF-v2\Celeb-synthesis\id16_id26_0006.mp4
+Input full path:C:\Users\91707\Desktop\Deepfake ML project\Celeb-DF-v2\Celeb-synthesis\id16_id26_0006.mp4
+Camera parameters:631.51,631.51,475,250
+Output csv:id16_id26_0006.csv
+Gaze: 0
+AUs: 1
+Landmarks 2D: 0
+Landmarks 3D: 0
+Pose: 0
+Shape parameters: 0

@@ -1,0 +1,10 @@
+Input:C:\Users\91707\Desktop\Deepfake ML project\Celeb-DF-v2\Celeb-real\id29_0005.mp4
+Input full path:C:\Users\91707\Desktop\Deepfake ML project\Celeb-DF-v2\Celeb-real\id29_0005.mp4
+Camera parameters:582.812,582.812,426,240
+Output csv:id29_0005.csv
+Gaze: 0
+AUs: 1
+Landmarks 2D: 0
+Landmarks 3D: 0
+Pose: 0
+Shape parameters: 0

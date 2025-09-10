@@ -1,0 +1,19 @@
+AU Code Action	Muscle / Region
+AU01	Inner Brow Raiser	Frontalis (medial)
+AU02	Outer Brow Raiser	Frontalis (lateral)
+AU04	Brow Lowerer	Corrugator supercilii, Depressor glabellae
+AU05	Upper Lid Raiser	Levator palpebrae superioris
+AU06	Cheek Raiser	Orbicularis oculi (pars orbitalis)
+AU07	Lid Tightener	Orbicularis oculi (pars palpebralis)
+AU09	Nose Wrinkler	Levator labii superioris alaeque nasi
+AU10	Upper Lip Raiser	Levator labii superioris
+AU12	Lip Corner Puller	Zygomaticus major
+AU14	Dimpler	Buccinator
+AU15	Lip Corner Depressor	Depressor anguli oris
+AU17	Chin Raiser	Mentalis
+AU20	Lip Stretcher	Risorius (with platysma)
+AU23	Lip Tightener	Orbicularis oris
+AU25	Lips Part	Relaxation of orbicularis oris
+AU26	Jaw Drop	Masseter; relaxed temporalis
+AU28	Lip Suck	Orbicularis oris
+AU45	Blink	Orbicularis oculi (pars palpebralis)
